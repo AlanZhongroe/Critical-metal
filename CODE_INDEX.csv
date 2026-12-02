@@ -1,0 +1,41 @@
+path,role
+LICENSES/ASLOTH_LICENSE.md,Upstream ASLOTH licence; not a blanket licence for other projects
+external/grackle/CITATION,Grackle source excerpt or upstream notice
+external/grackle/LICENSE,Grackle source excerpt or upstream notice
+external/grackle/src/clib/solve_chemistry.c,Grackle source excerpt or upstream notice
+external/grackle/src/clib/solve_rate_cool_g.F,Grackle source excerpt or upstream notice
+external/grackle/src/python/pygrackle/fluid_container.py,Grackle source excerpt or upstream notice
+external/grackle/src/python/pygrackle/one_zone.py,Grackle source excerpt or upstream notice
+external/yt_p2p/COPYING.txt,"Upstream licence, credits or package metadata"
+external/yt_p2p/CREDITS,"Upstream licence, credits or package metadata"
+external/yt_p2p/setup.py,"Upstream licence, credits or package metadata"
+external/yt_p2p/yt_p2p/__init__.py,yt_p2p source excerpt
+external/yt_p2p/yt_p2p/models.py,yt_p2p source excerpt
+radiation/j21_calculator.py,Frozen corrected calculator used by selected histories
+radiation/recalculate_paper1_beta.py,Spectral beta generation; use campaign-specific frozen tables
+shielding/calculate_H2_self_shielding_from_hdf5.py,Column and shielding kernel
+tools/package_core_pipeline.py,Snapshot construction provenance
+workflow/apply_fixed_initial_self_shielding.py,Fixed initial H2 shielding profile
+workflow/artificial_j21_experiment.py,Imported workflow support module
+workflow/build_starcube_uid2116_allstar_8000K.py,Imported time and interpolation utilities; legacy CLI not recommended
+workflow/build_starcube_uid2116_no_extension.py,Radiation interpolation and dissociation conversion
+workflow/clean_middle_metallicity.py,Cube-building orchestration and audits
+workflow/clean_middle_radiation.py,Radiation sampling along halo histories
+workflow/full_paper1_radiation.py,Radiation companion and endpoint adapter
+workflow/hybrid_square_experiment.py,Optional example campaign wrapper
+workflow/native_on_both_shielded.py,Optional native-LW restoration
+workflow/paper1_matched_halo_cubes.py,Catalogue matching and tree tracking
+workflow/parallel_metallicity_workers.py,Independent parallel execution
+workflow/plot_jcrit_exposure.py,Imported workflow support module
+workflow/plot_multi_halo_j21_metallicity_comparison.py,Imported workflow support module
+workflow/replace_quadratic_background.py,Revised background prescription
+workflow/run_full_paper1_grid.py,Full-history metallicity runner
+workflow/run_metallicity_grid_fixed_legacy_finaltime.py,Shared chemistry settings and fixed endpoint runner
+workflow/run_square_pulse_grid.py,Optional artificial time-dependent radiation forcing
+workflow/search_clean_middle_exposure.py,Imported workflow support module
+workflow/shield_background_all_halos.py,Background/local shielding and precision-safe rate assembly
+workflow/submit_quadratic_background_grid.py,Grid audit and collapse summary
+workflow/summarize_single_star_metallicity_grid.py,Imported workflow support module
+workflow/test_pulse_smoke_times.py,Zero-width and endpoint regression tests
+workflow/test_shielded_local_recovery.py,Imported workflow support module
+workflow/wiggling_halo_j21.py,Imported workflow support module

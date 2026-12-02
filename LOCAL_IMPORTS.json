@@ -1,0 +1,79 @@
+{
+  "test_pulse_smoke_times.py": [
+    "run_square_pulse_grid.py"
+  ],
+  "run_square_pulse_grid.py": [
+    "full_paper1_radiation.py",
+    "run_metallicity_grid_fixed_legacy_finaltime.py"
+  ],
+  "run_metallicity_grid_fixed_legacy_finaltime.py": [],
+  "full_paper1_radiation.py": [
+    "build_starcube_uid2116_allstar_8000K.py",
+    "plot_jcrit_exposure.py",
+    "plot_multi_halo_j21_metallicity_comparison.py"
+  ],
+  "plot_multi_halo_j21_metallicity_comparison.py": [],
+  "plot_jcrit_exposure.py": [
+    "build_starcube_uid2116_allstar_8000K.py",
+    "plot_multi_halo_j21_metallicity_comparison.py"
+  ],
+  "build_starcube_uid2116_allstar_8000K.py": [],
+  "hybrid_square_experiment.py": [
+    "native_on_both_shielded.py",
+    "parallel_metallicity_workers.py",
+    "submit_quadratic_background_grid.py"
+  ],
+  "submit_quadratic_background_grid.py": [
+    "parallel_metallicity_workers.py",
+    "summarize_single_star_metallicity_grid.py"
+  ],
+  "summarize_single_star_metallicity_grid.py": [],
+  "parallel_metallicity_workers.py": [],
+  "native_on_both_shielded.py": [
+    "submit_quadratic_background_grid.py"
+  ],
+  "run_full_paper1_grid.py": [
+    "full_paper1_radiation.py",
+    "run_metallicity_grid_fixed_legacy_finaltime.py"
+  ],
+  "shield_background_all_halos.py": [
+    "submit_quadratic_background_grid.py",
+    "test_shielded_local_recovery.py"
+  ],
+  "test_shielded_local_recovery.py": [
+    "shield_background_all_halos.py"
+  ],
+  "apply_fixed_initial_self_shielding.py": [],
+  "clean_middle_metallicity.py": [
+    "full_paper1_radiation.py",
+    "plot_multi_halo_j21_metallicity_comparison.py"
+  ],
+  "replace_quadratic_background.py": [],
+  "build_starcube_uid2116_no_extension.py": [
+    "build_starcube_uid2116_allstar_8000K.py"
+  ],
+  "paper1_matched_halo_cubes.py": [
+    "build_starcube_uid2116_allstar_8000K.py",
+    "wiggling_halo_j21.py"
+  ],
+  "wiggling_halo_j21.py": [
+    "artificial_j21_experiment.py",
+    "plot_jcrit_exposure.py",
+    "plot_multi_halo_j21_metallicity_comparison.py"
+  ],
+  "artificial_j21_experiment.py": [
+    "apply_fixed_initial_self_shielding.py",
+    "plot_jcrit_exposure.py",
+    "plot_multi_halo_j21_metallicity_comparison.py"
+  ],
+  "clean_middle_radiation.py": [
+    "build_starcube_uid2116_allstar_8000K.py",
+    "plot_jcrit_exposure.py",
+    "search_clean_middle_exposure.py"
+  ],
+  "search_clean_middle_exposure.py": [
+    "build_starcube_uid2116_allstar_8000K.py",
+    "paper1_matched_halo_cubes.py",
+    "plot_jcrit_exposure.py"
+  ]
+}

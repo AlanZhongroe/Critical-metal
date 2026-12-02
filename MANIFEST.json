@@ -1,0 +1,282 @@
+[
+  {
+    "path": "LICENSES/ASLOTH_LICENSE.md",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/LICENSE.md",
+    "role": "Upstream ASLOTH licence; not a blanket licence for other projects",
+    "bytes": 1076,
+    "sha256": "34e4c9fc6ab1014299b8706d68246e1ebadc4cd9b3ae0a30753382590da26aef"
+  },
+  {
+    "path": "external/grackle/CITATION",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/CITATION",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 1213,
+    "sha256": "102a8b030459392e97d961b84e0fdc690c9c457ab7195ffc00bce11cfbd0fdc1"
+  },
+  {
+    "path": "external/grackle/LICENSE",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/LICENSE",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 4491,
+    "sha256": "a085c6b50d804f73ee99e5ede3dd4390a49a0ff261d1c7cc145d6c029e6f80bb"
+  },
+  {
+    "path": "external/grackle/src/clib/solve_chemistry.c",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/src/clib/solve_chemistry.c",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 16577,
+    "sha256": "fc2255b0e2b36524f8ac7321ad602077eff17a3c895168cc9132f8d7f74e14a7"
+  },
+  {
+    "path": "external/grackle/src/clib/solve_rate_cool_g.F",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/src/clib/solve_rate_cool_g.F",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 91058,
+    "sha256": "1e2376aafa9e3456b1f6d14fcc78213dd7aed505d559c7474a55eca85ac139bd"
+  },
+  {
+    "path": "external/grackle/src/python/pygrackle/fluid_container.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/src/python/pygrackle/fluid_container.py",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 5431,
+    "sha256": "c1487cbd03d8e17f63ed15e96f8ea3e48801b58de0f4423eb4eb899a2834c25c"
+  },
+  {
+    "path": "external/grackle/src/python/pygrackle/one_zone.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/grackle-p2p/src/python/pygrackle/one_zone.py",
+    "role": "Grackle source excerpt or upstream notice",
+    "bytes": 39598,
+    "sha256": "6b775a6a25ff7572f54deedc10f2b86e328fa52ba0c1ec896e734d1ff62935e0"
+  },
+  {
+    "path": "external/yt_p2p/COPYING.txt",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/COPYING.txt",
+    "role": "Upstream licence, credits or package metadata",
+    "bytes": 1651,
+    "sha256": "35a8231363a4076fb34033a8635341001de89a55d89af6a5e3d7644fcf86e8fc"
+  },
+  {
+    "path": "external/yt_p2p/CREDITS",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/CREDITS",
+    "role": "Upstream licence, credits or package metadata",
+    "bytes": 69,
+    "sha256": "5346a58512d4a451fb958ca1ed945c604e270e7607ab56fc53033218387bd4fc"
+  },
+  {
+    "path": "external/yt_p2p/setup.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/setup.py",
+    "role": "Upstream licence, credits or package metadata",
+    "bytes": 1041,
+    "sha256": "e131d390b9cc75bff51ab94f2c0d10f8c87f9df1d3af1281610a4d649121f7f4"
+  },
+  {
+    "path": "external/yt_p2p/yt_p2p/__init__.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/yt_p2p/__init__.py",
+    "role": "yt_p2p source excerpt",
+    "bytes": 533,
+    "sha256": "5e6166a72285cf8a59da40c30aade9fdc73746f2e7e656504b5492ae9ba92ec0"
+  },
+  {
+    "path": "external/yt_p2p/yt_p2p/models.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/yt_p2p/models.py",
+    "role": "yt_p2p source excerpt",
+    "bytes": 8182,
+    "sha256": "000fe7fb1de43b79edaec9d85bf50222d8f738df2a99384c1291cf49fd581952"
+  },
+  {
+    "path": "radiation/j21_calculator.py",
+    "source": "/ceph/cephfs/azhong/p2p_reproduce/paper1_range32_star334267090_20261016/history_inputs/j21_calculator.py",
+    "role": "Frozen corrected calculator used by selected histories",
+    "bytes": 36957,
+    "sha256": "af1843efc17778172d6a017fad26ae0d8ae7f827d5e41e729c63b93535955d36"
+  },
+  {
+    "path": "radiation/recalculate_paper1_beta.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/background/recalculate_paper1_beta.py",
+    "role": "Spectral beta generation; use campaign-specific frozen tables",
+    "bytes": 9359,
+    "sha256": "116eb1abde57fd432df3f66ab46b9696c212e672c8b70c8b8de4a917e1ade535"
+  },
+  {
+    "path": "shielding/calculate_H2_self_shielding_from_hdf5.py",
+    "source": "/ceph/cephfs/azhong/software_reproduce/yt_p2p/calculate_H2_self_shielding_from_hdf5.py",
+    "role": "Column and shielding kernel",
+    "bytes": 12540,
+    "sha256": "088934ea9edf1ee6140b4be2007ee27dc12ec3baf2a9bab2374b891dacd01e0b"
+  },
+  {
+    "path": "tools/package_core_pipeline.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/package_core_pipeline.py",
+    "role": "Snapshot construction provenance",
+    "bytes": 6517,
+    "sha256": "ee9d24f07796d7cfb6c927def54d2f57f42476f36d81cd1eae5cb9a589b810cb"
+  },
+  {
+    "path": "workflow/apply_fixed_initial_self_shielding.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/apply_fixed_initial_self_shielding.py",
+    "role": "Fixed initial H2 shielding profile",
+    "bytes": 8924,
+    "sha256": "0fe4ae15791056bd89dc8c2750d86e2d4ac8f26458c0652a91f7acce20243ba5"
+  },
+  {
+    "path": "workflow/artificial_j21_experiment.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/artificial_j21_experiment.py",
+    "role": "Imported workflow support module",
+    "bytes": 16854,
+    "sha256": "45fa60e1f2da8a84992a877e4e1505310c3181eb5836a7eedf5dcf38ef32d1f7"
+  },
+  {
+    "path": "workflow/build_starcube_uid2116_allstar_8000K.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/build_starcube_uid2116_allstar_8000K.py",
+    "role": "Imported time and interpolation utilities; legacy CLI not recommended",
+    "bytes": 14421,
+    "sha256": "8a05be0edf6b92fbde3733b14e823a6fd2674bea626050d9a0659453c1c01a5e"
+  },
+  {
+    "path": "workflow/build_starcube_uid2116_no_extension.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/build_starcube_uid2116_no_extension.py",
+    "role": "Radiation interpolation and dissociation conversion",
+    "bytes": 8455,
+    "sha256": "196dbf757403325238933ff71744b7d8216476652ec8f415d36d842f1e1e0069"
+  },
+  {
+    "path": "workflow/clean_middle_metallicity.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/clean_middle_metallicity.py",
+    "role": "Cube-building orchestration and audits",
+    "bytes": 8298,
+    "sha256": "28c0d18ef6350320b8702b5e74b99e7036e42b9795bd4ed74e7769b2de0a0773"
+  },
+  {
+    "path": "workflow/clean_middle_radiation.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/clean_middle_radiation.py",
+    "role": "Radiation sampling along halo histories",
+    "bytes": 14658,
+    "sha256": "46e19d38e9f0aafc1a3a6966bde46f1acf6b39aeb42fb0345d12dd5f5d2f971d"
+  },
+  {
+    "path": "workflow/full_paper1_radiation.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/full_paper1_radiation.py",
+    "role": "Radiation companion and endpoint adapter",
+    "bytes": 9758,
+    "sha256": "b17f0f664b2621e67e0b1b65f6521d23116986123af7fb52bb04d3f47537ed07"
+  },
+  {
+    "path": "workflow/hybrid_square_experiment.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/hybrid_square_experiment.py",
+    "role": "Optional example campaign wrapper",
+    "bytes": 17223,
+    "sha256": "52cc6c272630feeab98945cc77cf041fec378eecf3544ceff15d601e6106eef8"
+  },
+  {
+    "path": "workflow/native_on_both_shielded.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/native_on_both_shielded.py",
+    "role": "Optional native-LW restoration",
+    "bytes": 11623,
+    "sha256": "45efa7652b0e17dc9ee12e060d1c451cfaac45a8aa17cb0d7a1a38de2c40641a"
+  },
+  {
+    "path": "workflow/paper1_matched_halo_cubes.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/paper1_matched_halo_cubes.py",
+    "role": "Catalogue matching and tree tracking",
+    "bytes": 13773,
+    "sha256": "ac3ab2786d58bf7058f44cbb60cbdf3f46efca32d426edeb38f659fb1d50ab63"
+  },
+  {
+    "path": "workflow/parallel_metallicity_workers.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/parallel_metallicity_workers.py",
+    "role": "Independent parallel execution",
+    "bytes": 4025,
+    "sha256": "24488755372e01c33d32df3f3de26067289bf5891eea94a9ff510588672bdaeb"
+  },
+  {
+    "path": "workflow/plot_jcrit_exposure.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/plot_jcrit_exposure.py",
+    "role": "Imported workflow support module",
+    "bytes": 17450,
+    "sha256": "e29901693d60206a1bae9551e672ca6ab07fba41d6939288c8aac38c2e74e5c8"
+  },
+  {
+    "path": "workflow/plot_multi_halo_j21_metallicity_comparison.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/plot_multi_halo_j21_metallicity_comparison.py",
+    "role": "Imported workflow support module",
+    "bytes": 15207,
+    "sha256": "b6cabe95ce2f61732662a2d6f140ebc992c9eb08d5b02ec4c83a2a67240bbdc4"
+  },
+  {
+    "path": "workflow/replace_quadratic_background.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/replace_quadratic_background.py",
+    "role": "Revised background prescription",
+    "bytes": 14733,
+    "sha256": "1fe53fbdaf641a0c337743b5ac3a3bcd611b16908f7e81117697375527c7fd13"
+  },
+  {
+    "path": "workflow/run_full_paper1_grid.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/run_full_paper1_grid.py",
+    "role": "Full-history metallicity runner",
+    "bytes": 4844,
+    "sha256": "0f2b02f2c3ce7f183d610ec0ec0cba0991a0ba09780d43448afb0c4d8be16fee"
+  },
+  {
+    "path": "workflow/run_metallicity_grid_fixed_legacy_finaltime.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/run_metallicity_grid_fixed_legacy_finaltime.py",
+    "role": "Shared chemistry settings and fixed endpoint runner",
+    "bytes": 4633,
+    "sha256": "3dab808c06b62303a968e81436a58f7b2a8c5de7b133029399b758601718ad04"
+  },
+  {
+    "path": "workflow/run_square_pulse_grid.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/run_square_pulse_grid.py",
+    "role": "Optional artificial time-dependent radiation forcing",
+    "bytes": 10084,
+    "sha256": "74808ea59eeaaf6434593b005cc24587e4a45b443a23673137c2fcf62116926e"
+  },
+  {
+    "path": "workflow/search_clean_middle_exposure.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/search_clean_middle_exposure.py",
+    "role": "Imported workflow support module",
+    "bytes": 7420,
+    "sha256": "dc882c742aafa130ce0ce0b0378dabb5af3a5de3cb51795e0ebaa099921a29ce"
+  },
+  {
+    "path": "workflow/shield_background_all_halos.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/shield_background_all_halos.py",
+    "role": "Background/local shielding and precision-safe rate assembly",
+    "bytes": 17077,
+    "sha256": "50dcebd8506cf2a2be3fbe5f846fb89c6c5a23f438f881ad2502a5c0977fe380"
+  },
+  {
+    "path": "workflow/submit_quadratic_background_grid.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/submit_quadratic_background_grid.py",
+    "role": "Grid audit and collapse summary",
+    "bytes": 7047,
+    "sha256": "9b5126fb9c0d24a7f5e7d4cd2a21370d756d5fd8d6cce4126d17961508075b60"
+  },
+  {
+    "path": "workflow/summarize_single_star_metallicity_grid.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/summarize_single_star_metallicity_grid.py",
+    "role": "Imported workflow support module",
+    "bytes": 2632,
+    "sha256": "ef71ecbb09c47751edbeb5ca126762d7a7f9fc800104b9f99171972c05fb2024"
+  },
+  {
+    "path": "workflow/test_pulse_smoke_times.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/test_pulse_smoke_times.py",
+    "role": "Zero-width and endpoint regression tests",
+    "bytes": 1067,
+    "sha256": "6f47be1f0afcc18a21cdb50fed9862dfa47019e72b67764dbb9c4f50ff77e587"
+  },
+  {
+    "path": "workflow/test_shielded_local_recovery.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/test_shielded_local_recovery.py",
+    "role": "Imported workflow support module",
+    "bytes": 2085,
+    "sha256": "a0ad1e701898352b882996274f0817950bd640f8eefb9d303bbcef5d002474c7"
+  },
+  {
+    "path": "workflow/wiggling_halo_j21.py",
+    "source": "/ceph/cephfs/azhong/asloth_ref_old/scripts/orbit_j21_workflow/wiggling_halo_j21.py",
+    "role": "Imported workflow support module",
+    "bytes": 12787,
+    "sha256": "92a1553653fa8e20cff476de42ae90a0695feff03a569fb0da97c035e5af768c"
+  }
+]

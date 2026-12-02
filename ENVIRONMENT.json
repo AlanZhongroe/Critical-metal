@@ -1,0 +1,19 @@
+{
+  "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:02) [GCC 11.2.0]",
+  "packages": {
+    "numpy": "2.3.1",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "h5py": "3.14.0",
+    "yt": "4.4.2",
+    "unyt": "3.0.4",
+    "PyYAML": "6.0.2"
+  },
+  "upstream_commits": {
+    "/ceph/cephfs/azhong/asloth_ref_old": "4ce57250dc992f2fa5573d0cd4bee2489f2eae1c",
+    "/home/azhong/software_reproduce/yt_p2p": "6a7b7065c906891e253958c78fe59eeba5ebc12b",
+    "/home/azhong/software_reproduce/grackle-p2p": "009401a9c5a26161da5ed7657c09090e75da440c"
+  },
+  "note": "Working trees may contain modifications; MANIFEST hashes identify copied files."
+}
